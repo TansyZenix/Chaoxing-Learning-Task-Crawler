@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.env
+
+# 项目生成的文件
+questions.txt
+answers.txt
+所有作业题目.docx
+所有作业答案.docx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
